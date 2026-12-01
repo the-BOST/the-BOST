@@ -36,8 +36,3 @@ PORT     STATE  SERVICE   VERSION
 root@the-BOST:~$ █
 ```
 
-## `> cat stats.log`
-
-<p align="center">
-  <img src="./assets/stats.svg" alt="GitHub stats" height="170"/>
-</p>
