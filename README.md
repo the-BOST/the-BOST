@@ -31,7 +31,7 @@ PORT     STATE  SERVICE   VERSION
 22/tcp   open   recon     OSINT toolkit (Maltego, SpiderFoot, Shodan)
 443/tcp  open   pentest   Burp Suite, Nmap, Metasploit
 1337/tcp open   reverse   Ghidra
-8080/tcp open   code      Python, Bash
+8080/tcp open   code      Python, Bash, shell
 
 root@the-BOST:~$ █
 ```
