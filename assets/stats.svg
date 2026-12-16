@@ -12,7 +12,7 @@
   <rect x="1.5" y="1.5" width="447" height="227" rx="12" fill="#0d0221" stroke="url(#neon)" stroke-width="3"/>
   <g fill="#d1f7ff" font-family="Fira Code, JetBrains Mono, Consolas, monospace">
   <text class="t" x="25" y="36">&gt; the-BOST's stats</text>
-  <g class="in" style="animation-delay:0.00s"><text x="25" y="72" font-size="14" fill="#00f7ff">[*]</text><text x="62" y="72" font-size="14">Total stars:</text><text x="295" y="72" font-size="14" font-weight="700" text-anchor="end">2</text></g>
+  <g class="in" style="animation-delay:0.00s"><text x="25" y="72" font-size="14" fill="#00f7ff">[*]</text><text x="62" y="72" font-size="14">Total stars:</text><text x="295" y="72" font-size="14" font-weight="700" text-anchor="end">3</text></g>
   <g class="in" style="animation-delay:0.12s"><text x="25" y="98" font-size="14" fill="#00f7ff">[+]</text><text x="62" y="98" font-size="14">Commits (1y):</text><text x="295" y="98" font-size="14" font-weight="700" text-anchor="end">188</text></g>
   <g class="in" style="animation-delay:0.24s"><text x="25" y="124" font-size="14" fill="#00f7ff">[&gt;]</text><text x="62" y="124" font-size="14">Pull requests:</text><text x="295" y="124" font-size="14" font-weight="700" text-anchor="end">0</text></g>
   <g class="in" style="animation-delay:0.36s"><text x="25" y="150" font-size="14" fill="#00f7ff">[!]</text><text x="62" y="150" font-size="14">Issues:</text><text x="295" y="150" font-size="14" font-weight="700" text-anchor="end">0</text></g>
